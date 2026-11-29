@@ -1,0 +1,18 @@
+{
+  "themeLight": "Cambiar a modo claro",
+  "themeDark": "Cambiar a modo oscuro",
+  "menuOpen": "Abrir menú",
+  "menuClose": "Cerrar menú",
+  "navAriaLabel": "Navegación principal",
+  "language": "Cambiar idioma",
+  "linkedin": "Ir a LinkedIn en una pestaña nueva",
+  "github": "Ir a GitHub en una pestaña nueva",
+  "downloadCv": "Descargar CV",
+  "downloadCvAria": "Descargar currículum en PDF",
+  "aboutImageAlt": "Foto de Aylen",
+  "site": "Visitar sitio en una pestaña nueva",
+  "demo": "Ver demo en una pestaña nueva",
+  "email": "Enviar un email",
+  "more": "Leer más",
+  "less": "Leer menos"
+}

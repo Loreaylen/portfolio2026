@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About me",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Hi! My name is <span>Aylen Gil</span>",
+    "role": "I'm a FullStack Developer",
+    "focus": "With over 3 years of experience in IT, currently focused on frontend development with React and TypeScript."
+  },
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "I'm a Fullstack Developer focused on frontend development, with experience working with React and TypeScript. Throughout my career in IT, I've worked across different areas, including development, QA, functional analysis, and integrations.",
+      "My experience has allowed me to understand different stages of the software development process and how a business need can be transformed into a technical solution.",
+      "I enjoy understanding how things work, bringing structure to information, and leaving each project clearer and more organized than I found it. That's why I care about writing clean code, applying good practices, and building systems that are easy to understand, maintain, and continue developing."
+    ]
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "experience": {
+    "title": "Work Experience"
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "If you'd like to learn more about my work or get in touch, you can reach me by email or find me on LinkedIn."
+  },
+  "footer": {
+    "copyright": "© 2026 Aylen. All rights reserved.",
+    "attributionsTitle": "Icons"
+  }
+}
