@@ -2,7 +2,7 @@ export interface ProjectData {
   name: string,
   description: string,
   technologies: string[],
-  imageUrl: string,
+  imageKey: string,
   imageAlt: string,
   githubUrl: string,
   siteUrl?: string,

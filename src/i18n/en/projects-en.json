@@ -8,7 +8,7 @@
         "React",
         "JavaScript"
       ],
-      "imageUrl": "/src/assets/img/portfolio-samu.webp",
+      "imageKey": "samu",
       "imageAlt": "View of Samuel's portfolio featuring a photography gallery",
       "githubUrl": "https://github.com/Codelens-work/-Portfolio-Samuel-Carranza",
       "siteUrl": "https://samuel-carranza.vercel.app/"

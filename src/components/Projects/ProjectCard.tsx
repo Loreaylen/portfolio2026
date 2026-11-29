@@ -7,6 +7,8 @@ import siteIcon from "@/assets/icons/web.svg?react"
 import demoIcon from "@/assets/icons/play.svg?react"
 import ActionLink from "../ActionLink/ActionLink";
 
+import portfolioSamuImg from "@/assets/img/portfolio-samu.webp"
+
 const ProjectCard = ({ project, i }: { project: ProjectData; i: number }) => {
 
   const { t } = useTranslation("common")
@@ -30,9 +32,14 @@ const ProjectCard = ({ project, i }: { project: ProjectData; i: number }) => {
     }
   ]
 
+  const projectImages: Record<string, string> = {
+      samu: portfolioSamuImg
+    }
+
+
   return (
     <article key={i} className="bg-cards block max-w-sm shadow-md shadow-border rounded-lg relative overflow-hidden">
-      <img className="mask-b-from-50% mask-b-to-100% " src={project.imageUrl} alt={project.imageAlt} />
+      <img className="mask-b-from-50% mask-b-to-100% " src={projectImages[project.imageKey]} alt={project.imageAlt} />
       <h3 className="px-5 py-2 text-2xl font-semibold tracking-tight text-text-primary">{project.name}</h3>
       <div className="px-5 mb-3 flex flex-row flex-wrap gap-1.5">
         {
