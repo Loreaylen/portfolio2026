@@ -1,3 +1,4 @@
+@import "fonts.css";
 @import "tailwindcss";
 
 @theme {
@@ -20,7 +21,6 @@
   --font-manrope: "Manrope", sans-serif;
   --font-jakarta: "Plus Jakarta Sans", sans-serif;
   --font-onest:  "Onest", sans-serif;
-  --font-outfit: "Outfit", sans-serif;
 
   /*Animaciones*/
 
