@@ -37,9 +37,10 @@ const Footer = () => {
           <h4 className='uppercase font-bold'>{t('attributionsTitle')}</h4>
           <ul className='flex flex-col gap-1'>
             {
-              attributions.map((item: Attribution) => {
+              attributions.map((item: Attribution, i) => {
                 return (
                   <Trans
+                    key={i}
                     parent="li"
                     components={{ a: <a href={item.url} referrerPolicy='no-referrer' rel='noopener' target='_blank' /> }}
                   >
