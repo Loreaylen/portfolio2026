@@ -70,19 +70,23 @@ const Header = () => {
       <aside className={`${isOpen ? 'max-lg:fixed' : 'max-lg:hidden'} grow flex bg-background flex-row items-center justify-between gap-10 max-lg:h-[calc(100dvh-5rem)] max-lg:w-50 max-lg:flex-col max-lg:bottom-0 max-lg:right-0 max-lg:border-l max-lg:border-b border-border max-lg:pb-5 max-lg:bg-cards`}>
         <Navbar />
 
-        <div className="flex items-center gap-5 px-5 max-lg:gap-7">
+        <div className="flex items-center gap-5 px-5">
           <button
             onClick={() => { toggleLanguage() }}
-            className="p-2 size-11 text-lg rounded-full text-cards border-border bg-action cursor-pointer"
+            className="p-2 h-11 w-18 text-lg rounded-lg text-cards border-border bg-action cursor-pointer font-bold transition-all duration-200 ease-out
+  hover:bg-action-hover
+  hover:shadow-[0_0_20px_color-mix(in_srgb,var(--color-cyan-400)_30%,transparent)]
+  hover:scale-110"
           >
             {i18n.resolvedLanguage?.toUpperCase()}
           </button>
           <button
             aria-label={t('${themeButtons[theme].label}')}
             onClick={() => { changeTheme() }}
-            className="cursor-pointer px-1 size-11 rounded-full border-2 border-border bg-cards"
+            className="cursor-pointer px-1 h-11 w-18 rounded-lg border-2 border-border bg-cards flex justify-center items-center group transition-all duration-200 ease-out 
+  hover:shadow-[0_0_20px_color-mix(in_srgb,var(--color-cyan-400)_30%,transparent)] hover:scale-110"
           >
-            <ThemeIcon className="text-action size-8" />
+            <ThemeIcon className="text-action size-8 group-hover:text-cyan-600" />
           </button>
         </div>
       </aside>

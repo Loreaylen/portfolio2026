@@ -28,12 +28,12 @@ const Footer = () => {
 
   return (
     <footer className='bg-background border-t border-border'>
-      <div className='p-5 flex justify-between flex-wrap gap-3'>
-        <div className='mb-6 md:mb-0 flex flex-row gap-2 w-64 items-center'>
+      <div className='p-5 grid grid-cols-12'>
+        <div className='mb-6 md:mb-0 col-span-6 justify-self-start flex flex-row gap-2 w-64 items-center'>
           <Logo className='size-10 text-action' />
           <span className='font-manrope font-semibold uppercase text-2xl text-action'>Aylen Gil</span>
         </div>
-        <div className='text-text-primary flex flex-col gap-3'>
+        <div className='text-text-primary col-span-6 justify-self-start flex flex-col gap-3'>
           <h4 className='uppercase font-bold'>{t('attributionsTitle')}</h4>
           <ul className='flex flex-col gap-1'>
             {

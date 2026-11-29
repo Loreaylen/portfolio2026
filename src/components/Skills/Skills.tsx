@@ -24,7 +24,7 @@ const Skills = () => {
         {categories.map((category: Category) => {
           return (
             <button
-              className={`border border-border bg-card rounded-lg px-3 py-0.5 text-border font-medium cursor-pointer`}
+              className={`border rounded-lg px-3 py-0.5 text-border font-medium cursor-pointer ${category === selectedCategory ? 'bg-action-glow text-background' : 'bg-card border-border'} transition-colors duration-200 hover:animate-pulse512 active:scale-90 active:shadow-[0_0_0_2px_greenyellow]`}
               key={category}
               aria-pressed={category === selectedCategory}
               onClick={() => selectCategory(category)}
